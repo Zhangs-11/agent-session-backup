@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-session-backup"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Local incremental snapshots and integrity checks for Codex and Claude Code sessions"
+
+[project.scripts]
+agent-session-backup = "agent_session_backup:main"
+
+[tool.setuptools]
+py-modules = ["agent_session_backup"]
